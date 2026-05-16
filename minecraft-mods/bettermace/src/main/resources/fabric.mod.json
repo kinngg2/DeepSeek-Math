@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "bettermace",
+  "version": "${version}",
+  "name": "BetterMace",
+  "description": "Улучшает использование Булавы (Mace) в Minecraft 1.21.4: AOE-удар по площади при смэш-атаке, опциональная молния при сильном падении, настраиваемый радиус и множители урона.",
+  "authors": [
+    "sammoa"
+  ],
+  "contact": {
+    "sources": "https://github.com/kinngg2/DeepSeek-Math"
+  },
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "dev.bettermace.BetterMace"
+    ]
+  },
+  "mixins": [
+    "bettermace.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

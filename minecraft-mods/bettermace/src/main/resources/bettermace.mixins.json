@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "dev.bettermace.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MaceItemMixin"
+  ],
+  "client": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
